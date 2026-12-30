@@ -1,0 +1,38 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <RootNamespace>FacilitiesMaintenanceDesk</RootNamespace>
+    <AssemblyName>FacilitiesMaintenanceDesk</AssemblyName>
+    <UseWindowsForms>true</UseWindowsForms>
+    <StartupObject>FacilitiesMaintenanceDesk.Program</StartupObject>
+    <ApplicationIcon>Resources\ApplicationLogo.ico</ApplicationIcon>
+    <OptionStrict>On</OptionStrict>
+    <OptionExplicit>On</OptionExplicit>
+    <OptionInfer>On</OptionInfer>
+    <Version>1.0.0</Version>
+    <Product>Facilities Maintenance Request Desk</Product>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Import Include="System.Data" />
+    <Import Include="System.Drawing" />
+    <Import Include="System.Windows.Forms" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="BCrypt.Net-Next" Version="4.2.0" />
+    <PackageReference Include="MySql.Data" Version="26.10.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Include="Resources\ApplicationLogo.png" LogicalName="ApplicationLogo.png" />
+    <EmbeddedResource Include="Resources\ApplicationLogo.ico" LogicalName="ApplicationLogo.ico" />
+    <None Update="appsettings.json" CopyToOutputDirectory="PreserveNewest" />
+    <!-- Optional file with your own settings. It overrides appsettings.json. -->
+    <None Update="appsettings.local.json" CopyToOutputDirectory="PreserveNewest" />
+    <None Update="facilities_maintenance_db.sql" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+
+</Project>

@@ -49,7 +49,7 @@ Public Class SplashScreen
         ShowButtons(False)
 
         Dim version = GetType(SplashScreen).Assembly.GetName().Version
-        AddCentered($"Version {version.ToString(3)}     © {Date.Today.Year} Facilities Maintenance Request Desk",
+        AddCentered($"Version {version.ToString(3)}     © {Date.Today.Year} Susan Nduta",
                     UIHelper.SmallFont, Color.FromArgb(160, 176, 201), 362, 22)
     End Sub
 

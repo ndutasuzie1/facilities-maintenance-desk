@@ -1,5 +1,7 @@
 # Facilities Maintenance Request Desk
 
+**Author:** Susan Nduta
+
 A Windows desktop application for reporting and managing building maintenance, written in VB.NET (Windows Forms) with a MySQL database.
 
 - **Requesters** submit requests and follow their progress.

@@ -13,6 +13,12 @@
     <OptionInfer>On</OptionInfer>
     <Version>1.0.0</Version>
     <Product>Facilities Maintenance Request Desk</Product>
+    <Authors>Susan Nduta</Authors>
+    <Company>Susan Nduta</Company>
+    <Copyright>Copyright © 2026 Susan Nduta</Copyright>
+    <!-- Keeps the folder path of the developer PC out of the built files. -->
+    <PathMap>$(MSBuildProjectDirectory)=/src/app</PathMap>
+    <EnableSourceLink>false</EnableSourceLink>
   </PropertyGroup>
 
   <ItemGroup>

@@ -7,6 +7,9 @@
     <StartupObject>FacilitiesMaintenanceDesk.Tests.TestProgram</StartupObject>
     <UseWindowsForms>true</UseWindowsForms>
     <OptionStrict>On</OptionStrict>
+    <Authors>Susan Nduta</Authors>
+    <PathMap>$(MSBuildProjectDirectory)=/src/tests</PathMap>
+    <EnableSourceLink>false</EnableSourceLink>
   </PropertyGroup>
 
   <ItemGroup>
